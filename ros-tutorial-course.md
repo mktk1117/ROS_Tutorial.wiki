@@ -13,9 +13,7 @@ source ~/.bashrc
 
 ### Install dependencies
 ```bash
-sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential -y
-sudo apt-get install python-catkin-tools -y
-sudo apt-get install ros-kinetic-geometry -y
+sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential python-catkin-tools ros-kinetic-geometry -y
 ```
 
 ### Setup workspace
