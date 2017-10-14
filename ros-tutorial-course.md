@@ -51,3 +51,14 @@ sudo apt-get install -y ccache
 echo 'export PATH="/usr/lib/ccache:$PATH"' | tee -a ~/.bashrc \
 && source ~/.bashrc && echo $PATH
 ```
+
+# Beginner Tutorial
+First, make a link to the beginner_tutorials folder.
+```bash
+cd ~/catkin_ws/src
+ln -s ~/git/tutorial/beginner_tutorials
+```
+Then, build it.
+```bash
+catkin build beginner_tutorials
+```
