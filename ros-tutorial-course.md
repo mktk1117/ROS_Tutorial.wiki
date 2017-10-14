@@ -22,7 +22,7 @@ First, clone this repo to your workspace.
 ```bash
 mkdir ~/ros_tutorial
 cd ~/ros_tutorial
-git clone ssh://git@192.168.1.100:10022/phenox-ros/tutorial.git
+git clone https://github.com/mktk1117/ROS_Tutorial.git
 ```
 
 
