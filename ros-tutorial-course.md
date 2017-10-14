@@ -35,7 +35,7 @@ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
 catkin config --merge-devel # this is important, otherwise you may get weird linking errors
 cd src
 wstool init
-wstool merge ~/ros_tutorial/tutorial/rosinstall/ethz_asl.rosinstall
+wstool merge ~/ros_tutorial/ROS_Tutorial/rosinstall/ethz_asl.rosinstall
 wstool update -j8
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
