@@ -56,7 +56,7 @@ echo 'export PATH="/usr/lib/ccache:$PATH"' | tee -a ~/.bashrc \
 First, make a link to the beginner_tutorials folder.
 ```bash
 cd ~/catkin_ws/src
-ln -s ~/git/tutorial/beginner_tutorials
+ln -s ~/ros_tutorial/ROS_Tutorial/beginner_tutorials
 ```
 Then, build it.
 ```bash
