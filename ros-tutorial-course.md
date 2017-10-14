@@ -37,6 +37,8 @@ cd src
 wstool init
 wstool merge ~/ros_tutorial/ROS_Tutorial/rosinstall/ethz_asl.rosinstall
 wstool update -j8
+cd ~/catkin_ws
+catkin build
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
